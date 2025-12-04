@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=round%20badge%20logo%2C%20circular%20green%20background%20%238BC34A%20with%20thick%20white%20border%20and%20thin%20black%20outline%3B%20two%20mango%20fruits%20with%20green%20leaves%3B%20gradient%20red%20orange%20to%20yellow%3B%20playful%20rounded%20white%20text%20Full%20Manguito%3B%20blue%20cloud%20splash%3B%20small%20yellow%20star%20sparkles%3B%20clean%20vector%20art&image_size=square" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Trae Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@300;400;600;700&family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&family=Merriweather:wght@400;700&family=Lato:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module">
+      if (import.meta.hot?.on) {
+        import.meta.hot.on('vite:error', (error) => {
+          if (error.err) {
+            console.error(
+              [error.err.message, error.err.frame].filter(Boolean).join('\n'),
+            )
+          }
+        })
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

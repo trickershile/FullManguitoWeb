@@ -1,0 +1,22 @@
+.admin-sidebar {
+  background: linear-gradient(180deg, #7FBE3F 0%, #9ACD5A 100%);
+  color: var(--bs-white);
+}
+
+.admin-sidebar .nav-link {
+  color: var(--bs-white);
+  opacity: 0.9;
+  border-radius: 8px;
+}
+
+.admin-sidebar .nav-link:hover { opacity: 1; }
+
+.admin-sidebar .nav-link.active {
+  background: rgba(255, 255, 255, 0.14);
+  border-left: 3px solid var(--bs-info);
+}
+
+.admin-topbar {
+  background: linear-gradient(90deg, #7FBE3F 0%, #9ACD5A 100%);
+}
+

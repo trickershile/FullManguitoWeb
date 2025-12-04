@@ -1,0 +1,21 @@
+.hero-title {
+  color: var(--bs-dark);
+}
+
+.hero-section {
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(154, 205, 90, 0.15) 0%, rgba(154, 205, 90, 0) 60%),
+              radial-gradient(1000px 500px at 90% 10%, rgba(0, 156, 220, 0.12) 0%, rgba(0, 156, 220, 0) 60%);
+  border-radius: 16px;
+}
+
+.features-card {
+  border: 1px solid var(--bs-info);
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(154, 205, 90, 0.12), rgba(255, 255, 255, 0.9));
+}
+
+.featured-card {
+  border: 1px solid var(--bs-info);
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(248, 249, 250, 1));
+}

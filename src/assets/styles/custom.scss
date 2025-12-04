@@ -1,0 +1,85 @@
+:root {
+  --bs-success: #9ACD5A;
+  --bs-primary: #DE5036;
+  --bs-info: #009CDC;
+  --bs-dark: #43672D;
+  --bs-warning: #F9EA62;
+  --bs-white: #FFFFFF;
+  --font-title: 'Fredoka', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Nunito', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  background-color: #F8F9FA;
+  font-family: var(--font-body);
+}
+
+a {
+  color: var(--bs-info);
+  text-decoration: none;
+}
+
+a:hover, a:focus {
+  text-decoration: none;
+}
+
+.nav-link { text-decoration: none; }
+.fm-navbar a { text-decoration: none; }
+
+.text-leaf {
+  color: var(--bs-dark);
+}
+
+.border-info-custom {
+  border-color: var(--bs-info) !important;
+}
+
+.badge-new {
+  background-color: var(--bs-warning);
+  color: var(--bs-dark);
+}
+
+/* Typography */
+h1, h2, h3, .navbar-brand {
+  font-family: var(--font-title);
+}
+.fm-navbar .nav-link {
+  font-family: var(--font-title);
+}
+
+/* Font themes */
+.font-theme-friendly {
+  --font-title: 'Fredoka', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Nunito', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+.font-theme-modern {
+  --font-title: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Open Sans', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+.font-theme-organic {
+  --font-title: 'Merriweather', Georgia, 'Times New Roman', serif;
+  --font-body: 'Lato', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Gradient utilities */
+.bg-gradient-leaf {
+  background: linear-gradient(90deg, #7FBE3F 0%, #9ACD5A 100%);
+}
+
+.bg-gradient-cloud {
+  background: linear-gradient(90deg, #007ab3 0%, #009CDC 100%);
+}
+
+.bg-gradient-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+/* Mango button */
+.btn-mango {
+  background: linear-gradient(90deg, #DE5036 0%, #c53f2a 100%);
+  color: var(--bs-white);
+  border: none;
+}
+.btn-mango:hover {
+  filter: brightness(1.05);
+}

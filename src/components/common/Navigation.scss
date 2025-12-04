@@ -1,0 +1,30 @@
+.fm-navbar {
+  background: linear-gradient(90deg, #7FBE3F 0%, #9ACD5A 100%) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.fm-navbar .navbar-nav {
+  justify-content: center;
+}
+
+.fm-navbar .nav-link {
+  color: var(--bs-info);
+  font-family: var(--font-title);
+}
+
+.fm-navbar .nav-link:hover {
+  color: #077fb0;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.fm-navbar .nav-link.active {
+  color: var(--bs-white);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fm-navbar .auth-btns {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
